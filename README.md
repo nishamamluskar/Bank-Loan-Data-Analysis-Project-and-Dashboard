@@ -107,7 +107,7 @@ Purpose:
 
 * **SQL** – Data querying, KPI calculation, segmentation
 * **Python (Pandas, Matplotlib/Seaborn)** – Data cleaning and analysis
-* **Power BI 
+* **Power BI**
 * **Jupyter Notebook** – Analysis documentation
 
 ---
