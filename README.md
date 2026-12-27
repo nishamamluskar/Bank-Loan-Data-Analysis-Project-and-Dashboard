@@ -110,8 +110,6 @@ Purpose:
 * **Power BI 
 * **Jupyter Notebook** – Analysis documentation
 
-*(You can customize this section based on your actual tools)*
-
 ---
 
 ## 5. Key Business Insights Generated
